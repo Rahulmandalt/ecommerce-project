@@ -115,7 +115,7 @@ export const loginController = async (req, res) => {
   }
 };
 
-//forgotPasswordController
+//forgotPasswordController api
 
 export const forgotPasswordController = async (req, res) => {
   try {
