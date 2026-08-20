@@ -1,5 +1,6 @@
 {
   "name": "Ecommerce-app",
+  "proxy": "https://mern-ecommerce-bqp3.onrender.com",
   "version": "1.0.0",
   "description": "ecommerce rest api",
   "main": "server.js",

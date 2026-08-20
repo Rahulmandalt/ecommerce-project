@@ -168,7 +168,7 @@ export const updateProductController = async (req, res) => {
     }
 
     const products = await productModel.findByIdAndUpdate(
-      req.params.pid,
+      req.params.pid,   
       { ...req.fields, slug: slugify(name) },
       { new: true }
     );
